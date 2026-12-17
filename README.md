@@ -148,6 +148,10 @@ There is no build step: plain ESM JavaScript runs directly. Tests use the built-
 runner. See `AGENTS.md` for repository conventions and `CONTRIBUTING.md` before opening a pull
 request.
 
+## Related projects
+
+For launching GitHub Copilot CLI from your editor, see [Copilot CLI Launcher](https://github.com/TheStreamCode/github-copilot-cli-launcher), a VS Code extension that opens the CLI in a fresh side terminal.
+
 ## Support
 
 See `SUPPORT.md`. Usage questions belong in GitHub Discussions, reproducible defects in GitHub
