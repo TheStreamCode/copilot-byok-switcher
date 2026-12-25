@@ -11,7 +11,7 @@ the same session as the GitHub models. Pick an Anthropic, OpenAI, DeepSeek, Qwen
 other provider model and the session talks straight to that provider with your key, while GitHub
 authentication and every other Copilot feature keep working. The picker is filled by live
 discovery from each configured provider. This is an independent, unofficial project and is not
-affiliated with GitHub.
+affiliated with GitHub or any provider; see [TRADEMARKS.md](TRADEMARKS.md).
 
 ## Install
 
