@@ -8,7 +8,7 @@ Security fixes are applied to the latest release only.
 
 Please do not report security vulnerabilities through public GitHub issues.
 
-Report it privately through [GitHub Security Advisories](https://github.com/TheStreamCode/copilot-byok-switcher/security/advisories/new) on this repository. If GitHub reporting is unavailable, email [info@mikesoft.it](mailto:info@mikesoft.it). Include the affected version, impact, reproduction steps, and any suggested mitigation.
+Report it privately through [GitHub Security Advisories](https://github.com/TheStreamCode/copilot-byok-switcher/security/advisories/new) on this repository. If GitHub reporting is unavailable, email [michael@mikesoft.it](mailto:michael@mikesoft.it). Include the affected version, impact, reproduction steps, and any suggested mitigation.
 
 You can expect an initial acknowledgement within five business days and a status update within 30 days.
 
