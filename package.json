@@ -64,7 +64,7 @@
   "funding": "https://github.com/sponsors/TheStreamCode",
   "license": "MIT",
   "dependencies": {
-    "cross-spawn": "^7.0.6"
+    "cross-spawn": "^8.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
